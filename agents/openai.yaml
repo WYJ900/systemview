@@ -1,0 +1,4 @@
+interface:
+  display_name: "SystemView"
+  short_description: "Build SVU circuits, run simulations, export FFT and capture plots"
+  default_prompt: "Use $systemview to build and verify a communication system, then export waveforms and spectra."

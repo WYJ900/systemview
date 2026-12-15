@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+*.svu
+*.csv
+*.png
+*.log
+*.exe
+*.dll
+.env*
+state/
